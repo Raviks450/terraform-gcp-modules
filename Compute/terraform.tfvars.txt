@@ -1,0 +1,22 @@
+instances = {
+  "web-server" = {
+    machine_type = "e2-medium"
+    zone         = "us-central1-a"
+    image        = "debian-cloud/debian-11"
+    disk_type    = "pd-ssd"
+    subnet_key   = "private-subnet"
+    disk_size_gb = 10
+    tags         = ["http", "https"]
+    labels       = { env = "dev", team = "security" }
+  }
+  "app-server" = {
+    machine_type = "e2-micro"
+    zone         = "us-central1-a"
+    image        = "debian-cloud/debian-12"
+    disk_type    = "pd-balanced"
+    subnet_key   = "public-subnet"
+    disk_size_gb = 20
+    tags         = ["app", "apps"]
+    labels       = { env = "testing", team = "finance" }
+  }
+}

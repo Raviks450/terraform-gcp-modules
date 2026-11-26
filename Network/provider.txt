@@ -1,0 +1,4 @@
+provider "google" {
+  project = "qwiklabs-gcp-02-4db8973945f9"
+  region  = "us-central1"
+}

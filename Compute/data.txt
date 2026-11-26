@@ -1,0 +1,8 @@
+# 📥 Read outputs from Network's local state
+data "terraform_remote_state" "network" {
+  backend = "gcs"
+  config = {
+    bucket = "terraform-state-files-2021"
+    prefix = "network"
+  }
+}
