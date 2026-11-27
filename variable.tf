@@ -17,3 +17,7 @@ variable "vm_name" {
 variable "machine_type" {
   type = string
 }
+
+variable "project_id" {
+  type = string
+}
