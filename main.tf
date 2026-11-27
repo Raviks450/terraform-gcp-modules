@@ -1,5 +1,5 @@
 module "network" {
-  source="./Network"
+  source="git::https://github.com/Raviks450/terraform-gcp-modules.git//modules/network?ref=main"
 
   vpc_name    = var.vpc_name
   subnet_name = var.subnet_name
@@ -7,7 +7,7 @@ module "network" {
   
 }
 module "compute" {
-  source = "./Compute"
+  source = "git::https://github.com/Raviks450/terraform-gcp-modules.git//modules/compute?ref=main"
 
   vm_name      = var.vm_name
   machine_type = var.machine_type
