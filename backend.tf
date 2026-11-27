@@ -1,7 +1,7 @@
 #Local Backend
 terraform {
   backend "local" {
-    path = "./network.tfstate"
+    path = "./myterraform.tfstate"
   }
 }
 

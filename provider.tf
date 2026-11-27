@@ -1,5 +1,5 @@
 provider "google" {
-  project = "qwiklabs-gcp-02-e0026012cad7"
-  region  = "us-central1"
-  zone    = "us-central1-c"
+  project = var.project_id
+  region  = var.region
+  zone    = var.zone
 }

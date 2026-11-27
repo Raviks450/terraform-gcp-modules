@@ -17,3 +17,15 @@ variable "vm_name" {
 variable "machine_type" {
   type = string
 }
+
+variable "project_id" {
+  type = string
+}
+
+variable "region" {
+  type = string
+}
+
+variable "zone" {
+  type = string
+}
